@@ -1,0 +1,27 @@
+# wellmanifest.registry/toon@1 projection=CONNECTOR_BINDINGS_V1 schema=wellmanifest.registry/connectors/v1
+entries[25]{id,uri,source_kind,effects}:
+  twin://host/browser/query/profile,twin://host/browser/query/profile,connector,read
+  twin://host/browser/query/sessions,twin://host/browser/query/sessions,connector,read
+  twin://host/constraints/query/from-profile,twin://host/constraints/query/from-profile,connector,read
+  twin://host/environment/query/inventory,twin://host/environment/query/inventory,connector,read
+  twin://host/environment/query/profile,twin://host/environment/query/profile,connector,read
+  twin://host/experience/query/retrieve,twin://host/experience/query/retrieve,connector,read
+  twin://host/flow/command/diagnose,twin://host/flow/command/diagnose,connector,read
+  twin://host/flow/command/execute,twin://host/flow/command/execute,connector,read
+  twin://host/flow/command/preflight,twin://host/flow/command/preflight,connector,read
+  twin://host/flow/command/rollback-ledger,twin://host/flow/command/rollback-ledger,connector,read
+  twin://host/flow/episode/command/run,twin://host/flow/episode/command/run,connector,read
+  twin://host/flow/goal/query/verify,twin://host/flow/goal/query/verify,connector,read
+  twin://host/flow/query/recall,twin://host/flow/query/recall,connector,read
+  twin://host/mock/command/create,twin://host/mock/command/create,connector,read
+  twin://host/mock/command/start-probe-stop,twin://host/mock/command/start-probe-stop,connector,read
+  twin://host/monitor/event,twin://host/monitor/event,connector,read
+  twin://host/plan/command/annotate,twin://host/plan/command/annotate,connector,read
+  twin://host/plan/command/from-prompt,twin://host/plan/command/from-prompt,connector,read
+  twin://host/plan/command/generate,twin://host/plan/command/generate,connector,read
+  twin://host/proof/command/gate,twin://host/proof/command/gate,connector,read
+  twin://host/proof/command/record,twin://host/proof/command/record,connector,read
+  twin://host/proof/query/check,twin://host/proof/query/check,connector,read
+  twin://host/sandbox/command/probe,twin://host/sandbox/command/probe,connector,read
+  twin://host/step/command/evaluate,twin://host/step/command/evaluate,connector,read
+  twin://host/step/query/feasibility,twin://host/step/query/feasibility,connector,read
