@@ -1,0 +1,339 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/browser/query/profile",
+      "kind": "local-function",
+      "name": "twin://host/browser/query/profile",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/browser/query/profile"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/browser/query/sessions",
+      "kind": "local-function",
+      "name": "twin://host/browser/query/sessions",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/browser/query/sessions"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/constraints/query/from-profile",
+      "kind": "local-function",
+      "name": "twin://host/constraints/query/from-profile",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/constraints/query/from-profile"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/environment/query/inventory",
+      "kind": "local-function",
+      "name": "twin://host/environment/query/inventory",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/environment/query/inventory"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/environment/query/profile",
+      "kind": "local-function",
+      "name": "twin://host/environment/query/profile",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/environment/query/profile"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/experience/query/retrieve",
+      "kind": "local-function",
+      "name": "twin://host/experience/query/retrieve",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/experience/query/retrieve"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/flow/command/diagnose",
+      "kind": "local-function",
+      "name": "twin://host/flow/command/diagnose",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/flow/command/diagnose"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/flow/command/execute",
+      "kind": "local-function",
+      "name": "twin://host/flow/command/execute",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/flow/command/execute"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/flow/command/preflight",
+      "kind": "local-function",
+      "name": "twin://host/flow/command/preflight",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/flow/command/preflight"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/flow/command/rollback-ledger",
+      "kind": "local-function",
+      "name": "twin://host/flow/command/rollback-ledger",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/flow/command/rollback-ledger"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/flow/episode/command/run",
+      "kind": "local-function",
+      "name": "twin://host/flow/episode/command/run",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/flow/episode/command/run"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/flow/goal/query/verify",
+      "kind": "local-function",
+      "name": "twin://host/flow/goal/query/verify",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/flow/goal/query/verify"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/flow/query/recall",
+      "kind": "local-function",
+      "name": "twin://host/flow/query/recall",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/flow/query/recall"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/mock/command/create",
+      "kind": "local-function",
+      "name": "twin://host/mock/command/create",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/mock/command/create"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/mock/command/start-probe-stop",
+      "kind": "local-function",
+      "name": "twin://host/mock/command/start-probe-stop",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/mock/command/start-probe-stop"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/monitor/event",
+      "kind": "local-function",
+      "name": "twin://host/monitor/event",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/monitor/event"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/plan/command/annotate",
+      "kind": "local-function",
+      "name": "twin://host/plan/command/annotate",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/plan/command/annotate"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/plan/command/from-prompt",
+      "kind": "local-function",
+      "name": "twin://host/plan/command/from-prompt",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/plan/command/from-prompt"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/plan/command/generate",
+      "kind": "local-function",
+      "name": "twin://host/plan/command/generate",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/plan/command/generate"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/proof/command/gate",
+      "kind": "local-function",
+      "name": "twin://host/proof/command/gate",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/proof/command/gate"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/proof/command/record",
+      "kind": "local-function",
+      "name": "twin://host/proof/command/record",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/proof/command/record"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/proof/query/check",
+      "kind": "local-function",
+      "name": "twin://host/proof/query/check",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/proof/query/check"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/sandbox/command/probe",
+      "kind": "local-function",
+      "name": "twin://host/sandbox/command/probe",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/sandbox/command/probe"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/step/command/evaluate",
+      "kind": "local-function",
+      "name": "twin://host/step/command/evaluate",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/step/command/evaluate"
+    },
+    {
+      "content_sha256": "sha256:a9c21e37613d9bb69996f79b3f886a04722fb8563e329748d61f01a95c0f2e37",
+      "effects": [
+        "read"
+      ],
+      "id": "twin://host/step/query/feasibility",
+      "kind": "local-function",
+      "name": "twin://host/step/query/feasibility",
+      "source_id": "CONNECTOR_BINDINGS",
+      "source_kind": "connector",
+      "source_path": "connector.manifest.json",
+      "uri": "twin://host/step/query/feasibility"
+    }
+  ],
+  "entry_count": 25,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CONNECTOR_BINDINGS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "registry/connector-bindings.registry.policy",
+  "spec_sha256": "sha256:da9bd5819a98b3765773e23b2aea5fff4358b1e445457df5e5b67474d313f241",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
